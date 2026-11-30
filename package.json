@@ -1,0 +1,1 @@
+{"description":"One-line roast of the Go programming language.","license":"MIT","name":"one-line-language-roast","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
